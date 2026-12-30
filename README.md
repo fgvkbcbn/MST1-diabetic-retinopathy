@@ -1,6 +1,6 @@
 # MST1 and diabetic retinopathy: transcriptomic and genetic analyses
 
-Analysis code accompanying the manuscript *Transcriptomic and genetic analyses of the early diabetic mouse retina nominate the circulating MSP axis as a candidate protective target* (prepared for *Experimental Gerontology*; manuscript EXG-D-26-02518).
+Analysis code accompanying the manuscript *Transcriptomic and genetic analyses of the early diabetic mouse retina nominate the circulating MSP axis as a candidate protective target* (prepared for *Molecular and Cellular Endocrinology*; manuscript reference EXG-D-26-02518 after journal transfer).
 
 The repository contains the analysis scripts for the NHANES survey-weighted models, two-sample Mendelian randomization (MR) and colocalization, bulk and single-cell transcriptomics of the GSE313176 mouse retina dataset, CellChat communication analysis, and the scripts that assemble Tables S11, S16, S25–S27 and Figures 1–8 from result CSV tables.
 
@@ -149,4 +149,4 @@ python3 tables_figures/build_figures.py
 
 - **Genome coordinate builds**: eQTLGen positions (`eqtl_pos`) are GRCh37 and FinnGen positions (`gwas_pos`) are GRCh38. Regional panels of Figure 7 plot on the GRCh38 axis and Table S16 reports both builds explicitly. The two MST1 lead variants (`rs140746667` and `rs34071734`) are separated by 309,200 bp on both builds. The shared-variant colocalization window rule filters each source's positions within +/-500 kb of the GRCh37 `GenePos` (49,724,157) before intersecting rsIDs, giving 432 shared variants.
 - **Single-cell and GSVA scope**: the 3-month single-cell experiment comprises one animal per condition (5 technical cell pools per group for GSVA). Cell-type proportion changes and GSVA scores are descriptive; differential-expression and Scissor P values are not treated as independent animal-level replication.
-- **Unassigned cells**: 260 cells are labeled `Unassigned` in `cell_umap_metadata.csv` (the same 260 cells labelled `RGC` in the initial module-score label table); they are excluded from cell-type-specific proportions.
+- **Unassigned cells**: 260 cells are labeled `Unassigned` in `cell_umap_metadata.csv` (the same 260 cells labeled `RGC` in the initial module-score label table); they are excluded from cell-type-specific proportions.
