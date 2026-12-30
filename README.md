@@ -1,6 +1,6 @@
 # MST1 and diabetic retinopathy: transcriptomic and genetic analyses
 
-Analysis code accompanying the manuscript *Transcriptomic and genetic analyses of the early diabetic mouse retina nominate the circulating MSP axis as a candidate protective target* (prepared for *Molecular and Cellular Endocrinology*; manuscript reference EXG-D-26-02518 after journal transfer).
+Analysis code accompanying the manuscript *Transcriptomic and genetic analyses of the early diabetic mouse retina nominate the circulating MSP axis as a candidate protective target* (prepared for *Experimental Gerontology*; manuscript reference EXG-D-26-02518).
 
 The repository contains the analysis scripts for the NHANES survey-weighted models, two-sample Mendelian randomization (MR) and colocalization, bulk and single-cell transcriptomics of the GSE313176 mouse retina dataset, CellChat communication analysis, and the scripts that assemble Tables S11, S16, S25–S27 and Figures 1–8 from result CSV tables.
 
